@@ -23,6 +23,7 @@ st.markdown("""
        padding:18px 22px; border-radius:14px; font-size:1.15rem;}
 div[data-testid="stMetric"] {background:#f4f8fb; border:1px solid #dbe7ef;
        padding:12px 16px; border-radius:12px;}
+div[data-testid="stMetric"] label, div[data-testid="stMetric"] div {color:#12384f !important;}
 .stButton>button {width:100%; height:3rem; font-size:1.05rem; font-weight:600;
        border-radius:10px;}
 </style>
