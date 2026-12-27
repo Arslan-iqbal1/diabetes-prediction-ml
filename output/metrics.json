@@ -1,0 +1,173 @@
+{
+  "dataset": {
+    "rows": 768,
+    "columns": 9
+  },
+  "explicit_nulls_total": 0,
+  "duplicate_rows_removed": 0,
+  "impossible_zero_counts": {
+    "Glucose": 5,
+    "BloodPressure": 35,
+    "SkinThickness": 227,
+    "Insulin": 374,
+    "BMI": 11
+  },
+  "hidden_missing_cells": 652,
+  "split": {
+    "train_rows": 537,
+    "test_rows": 231,
+    "train_positive": 187,
+    "test_positive": 81
+  },
+  "imputation_medians": {
+    "Glucose": 117.0,
+    "BloodPressure": 72.0,
+    "SkinThickness": 29.0,
+    "Insulin": 126.0,
+    "BMI": 32.4
+  },
+  "iqr_clipped_values": {
+    "Pregnancies": {
+      "train_values_clipped": 2,
+      "test_values_clipped": 2
+    },
+    "Glucose": {
+      "train_values_clipped": 0,
+      "test_values_clipped": 0
+    },
+    "BloodPressure": {
+      "train_values_clipped": 11,
+      "test_values_clipped": 3
+    },
+    "SkinThickness": {
+      "train_values_clipped": 60,
+      "test_values_clipped": 27
+    },
+    "Insulin": {
+      "train_values_clipped": 232,
+      "test_values_clipped": 97
+    },
+    "BMI": {
+      "train_values_clipped": 8,
+      "test_values_clipped": 3
+    },
+    "DiabetesPedigreeFunction": {
+      "train_values_clipped": 16,
+      "test_values_clipped": 9
+    },
+    "Age": {
+      "train_values_clipped": 5,
+      "test_values_clipped": 4
+    }
+  },
+  "clean_rows": 768,
+  "models": {
+    "Logistic Regression": {
+      "cv_accuracy_mean": 0.7804,
+      "cv_accuracy_std": 0.0368,
+      "test_accuracy": 0.7446,
+      "test_precision": 0.6618,
+      "test_recall": 0.5556,
+      "test_f1": 0.604,
+      "test_roc_auc": 0.8353,
+      "confusion_matrix": [
+        [
+          127,
+          23
+        ],
+        [
+          36,
+          45
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "cv_accuracy_mean": 0.691,
+      "cv_accuracy_std": 0.0537,
+      "test_accuracy": 0.6926,
+      "test_precision": 0.5694,
+      "test_recall": 0.5062,
+      "test_f1": 0.5359,
+      "test_roc_auc": 0.6498,
+      "confusion_matrix": [
+        [
+          119,
+          31
+        ],
+        [
+          40,
+          41
+        ]
+      ]
+    },
+    "Random Forest": {
+      "cv_accuracy_mean": 0.7599,
+      "cv_accuracy_std": 0.038,
+      "test_accuracy": 0.7489,
+      "test_precision": 0.6716,
+      "test_recall": 0.5556,
+      "test_f1": 0.6081,
+      "test_roc_auc": 0.8293,
+      "confusion_matrix": [
+        [
+          128,
+          22
+        ],
+        [
+          36,
+          45
+        ]
+      ]
+    },
+    "SVM (RBF)": {
+      "cv_accuracy_mean": 0.7711,
+      "cv_accuracy_std": 0.0509,
+      "test_accuracy": 0.7489,
+      "test_precision": 0.6769,
+      "test_recall": 0.5432,
+      "test_f1": 0.6027,
+      "test_roc_auc": 0.8171,
+      "confusion_matrix": [
+        [
+          129,
+          21
+        ],
+        [
+          37,
+          44
+        ]
+      ]
+    },
+    "KNN (k=5)": {
+      "cv_accuracy_mean": 0.7357,
+      "cv_accuracy_std": 0.0292,
+      "test_accuracy": 0.7576,
+      "test_precision": 0.6812,
+      "test_recall": 0.5802,
+      "test_f1": 0.6267,
+      "test_roc_auc": 0.7789,
+      "confusion_matrix": [
+        [
+          128,
+          22
+        ],
+        [
+          34,
+          47
+        ]
+      ]
+    }
+  },
+  "best_model": "Logistic Regression",
+  "selection_criterion": "highest 5-fold CV accuracy on training set",
+  "feature_importance_random_forest": {
+    "Glucose": 0.2664,
+    "BMI": 0.1616,
+    "Age": 0.1314,
+    "DiabetesPedigreeFunction": 0.1251,
+    "Pregnancies": 0.0907,
+    "BloodPressure": 0.0895,
+    "SkinThickness": 0.0709,
+    "Insulin": 0.0643
+  }
+}
